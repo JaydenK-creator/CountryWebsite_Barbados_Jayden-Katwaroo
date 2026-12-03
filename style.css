@@ -1,0 +1,19 @@
+h1 {
+  color: gold;
+  text-align: center;
+}
+
+body {
+  background-color: #D0D1AC;
+  margin: 0;
+}
+
+.links {
+  display: flex;
+  width: 100%;
+}
+
+.links a {
+  flex: 1;
+  text-align: center;
+}
