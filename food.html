@@ -2,7 +2,8 @@
 <html>
   <head>
     <title>Barbadian Food & Cuisine</title>
-    <link href="style.css" rel="stylesheet" type="text/css" />
+    <link href="common.css" rel="stylesheet" type="text/css" />
+    <link href="food.css" rel="stylesheet" type="text/css" />
     <link href="index.html" rel="index" type="text/html" />
   </head>
   <body>
@@ -16,9 +17,47 @@
       <p>Barbadian food is a delightful blend of African, Indian, and British influences. Signature dishes include flying fish with cou-cou, macaroni pie, and pudding and souse. The island's cuisine is known for its rich flavors, fresh seafood, and vibrant spices, offering a true taste of Bajan culture.</p>
     </section>
 
-    <iframe
-      class="food-video"
-      width="935" height="500" src="https://www.youtube-nocookie.com/embed/T0MaYgledhE?si=19V8VGx-KAOKIR_K" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-    </iframe>
+    <div class="food-gallery">
+      <section class="meat-meals-section" aria-label="Barbados meat meals">
+        <p class="barbados-meat-title">Barbados Meat Meals and traditional dishes</p>
+        <a class="food-image-link" href="https://www.foodandwine.com/barbados-essential-dishes-11887588">
+          <img src="https://www.foodandwine.com/thmb/ZgT0vNt2OChia66B8eznrtOgZHQ=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/Barbados-Food-Guide-FT-DGTL0226-Mustors-Harbour-4-7eda87b84220484aadfcef018d9a6b13.jpeg"
+          alt="Traditional Barbadian meat dishes" width="450" height="500">
+        </a>
+      </section>
+
+      <section class="sugar-cake-section" aria-label="Barbados Sugar Cake">
+        <p class="desert-meals">Barbados Desserts and Delightful Treats</p>
+        <a class="food-image-link" href="https://blog.thecrane.com/bajan-sweet-treats">
+          <img src="https://blog.thecrane.com/hs-fs/hubfs/barbados-sugar-cake-678x381.jpg?width=605&height=340&name=barbados-sugar-cake-678x381.jpg"
+          alt="Barbados Sugar Cake" class="barbados-sugar-cake">
+        </a>
+      </section>
+
+      <section class="Everyday-Bajan-Fruits" aria-label="Everyday Bajan Fruits">
+        <p class="barbados-fruits">Everyday Bajan Fruits</p>
+        <a class="fruit-image-link" href="https://www.chefspencil.com/barbados-fruit/">
+          <img src="https://www.chefspencil.com/wp-content/uploads/barbados-cherry.jpg.webp" alt="Barbados Fruits" class="barbados-fruits">
+        </a>
+      </section>
+    </div>
+
+
+    <figure class="food-video-section">
+      <iframe
+        class="food-video"
+        width="935"
+        height="500"
+        src="https://www.youtube-nocookie.com/embed/T0MaYgledhE?si=19V8VGx-KAOKIR_K"
+        title="Video about traditional Barbadian food and cuisine"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+      <figcaption>
+        This video explores traditional Barbadian cuisine, including local dishes,
+        fresh ingredients, and the flavors that make Bajan food unique.
+      </figcaption>
+    </figure>
   </body>
 </html>

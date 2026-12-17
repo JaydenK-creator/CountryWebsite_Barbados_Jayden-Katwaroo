@@ -1,0 +1,24 @@
+.cave-figure {
+  width: 30%;
+  margin: 20px auto;
+  text-align: center;
+}
+
+.cave-figure figcaption {
+  margin: 14px auto 0;
+  color: #003d82;
+  line-height: 1.5;
+}
+
+
+.cave-figure img {
+  display: block;
+  width: 100%;
+  max-width: 450px;
+  height: 500px;
+  margin: 0 auto;
+  object-fit: cover;
+  border: 4px solid #003d82;
+  box-sizing: border-box;
+  display: block;
+}
